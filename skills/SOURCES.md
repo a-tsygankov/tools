@@ -14,3 +14,13 @@ Reviewed public repository descriptions and license metadata on 2026-12-19. Thes
 | https://affectui.com | Check component-specific terms | optional AI UX |
 
 No licenses are asserted for unreviewed content. No copying of upstream files in this release. Use native agent installation only after explicit review and approval.
+
+## Additional engineering tools (optional, inspect pinned release and license before installing)
+- https://github.com/microsoft/playwright — browser regression and screenshots
+- https://github.com/dequelabs/axe-core — automated accessibility checks, not proof of WCAG compliance
+- https://github.com/GoogleChrome/lighthouse — performance and web audits
+- https://github.com/storybookjs/storybook — isolated component tests where warranted
+- https://github.com/konvajs/konva — editor canvas interaction
+- https://github.com/motiondivision/motion — React motion
+- https://github.com/juliangarnier/anime — framework-independent motion
+No new dependencies are automatically installed.
