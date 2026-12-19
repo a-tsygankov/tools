@@ -20,3 +20,7 @@ Video editor: normalized crop coordinates, time range in seconds, preview vs exp
 Agent traces: show actual status, timestamps and failures; no simulated progress presented as real.
 ## Acceptance
 No production changes before review; no framework migration by default; reduced motion works; controls remain responsive; prototypes label mock data. Record exact tested versions and commands. 
+
+## Interaction craftsmanship
+Use https://github.com/emilkowalski/skills and https://github.com/jakubkrehel/make-interfaces-feel-better as optional upstream review references. Inspect current versions before adoption. Distinguish direct control feedback (immediate, interruptible) from narrative transitions (product-specific timing). Preserve transform ownership: animate an inner wrapper or host rather than overwriting layout transforms. Test cancellation on navigation, option change, reduced-motion change and disconnect; never leave a hidden or transformed final state. Avoid delaying semantic state updates. On iOS verify stacking, safe areas and touch behavior.
+Suggested starting budgets (not mandatory): button feedback 80–150ms; ordinary transitions 200–350ms; timeline scrubbing immediate; Tarot reveal 1.2–2.8s per its DESIGN.md. Measure actual responsiveness. Do not speed up ceremonial motion merely to match generic UI guidance.
