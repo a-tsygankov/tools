@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {checkUiVersion} from './version-check.mjs';
+const current={ui:'1.2.3',build:'abc'};
+const run=(remote)=>checkUiVersion({current,url:'https://example.test/version.json',fetcher:async(url,opts)=>{assert.equal(opts.cache,'no-store');assert.ok(url.includes('_version_check='));return {ok:true,json:async()=>remote};}});
+test('same build',async()=>assert.equal((await run(current)).status,'current'));
+test('new or rolled back release',async()=>{for(const ui of ['1.2.4','1.2.2']) assert.equal((await run({ui})).status,'update');});
+test('same version different build',async()=>assert.equal((await run({ui:current.ui,build:'xyz'})).status,'update'));
+test('offline',async()=>assert.equal((await checkUiVersion({current,url:'/version.json',fetcher:async()=>{throw Error('offline')}})).status,'unavailable'));
+test('malformed manifest',async()=>assert.equal((await run({})).status,'unavailable'));
