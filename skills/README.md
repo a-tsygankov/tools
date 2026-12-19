@@ -17,3 +17,6 @@ Clone this repository, then instruct the agent to read the relevant SKILL.md fil
 
 ## Upstream
 See [SOURCES.md](SOURCES.md) for external references and review status. These local skills are independently authored project guidance, not copies of third-party skills. No external MCP or installer is required.
+
+## Mandatory release policy
+All adopting repositories must follow [release-engineering](release-engineering/SKILL.md) for independent module versioning, PWA startup update checks, safe rollout and deployment evidence. See [PWA reference](pwa-reference/README.md) for an adaptable implementation.
