@@ -81,7 +81,7 @@ Steps follow Onshape's [STL vs 3MF tech tip](https://www.onshape.com/en/resource
 Use the REST API for repeatable chores, such as exporting every configuration as 3MF after a change. Do not automate design work through it; the UI is faster.
 
 - **Never script a browser login with your password.** Create API keys yourself in Onshape under My Account > Developer. Individual accounts get at most two active keys, and a key only works on the stack it was created on ([API keys](https://onshape-public.github.io/docs/auth/apikeys)).
-- **Keep keys out of chats and repos.** Store them in a local file such as `onshape-api.local.json` (this repository ignores `*.local.json` and `*.local.txt`), or in environment variables.
+- **Keep keys out of chats and repos.** Store them in a local file such as `onshape-api.local.json` (this repository ignores `*.local` and `*.local.*`), or in environment variables.
 - Base URL: `https://cad.onshape.com/api/v<N>`; URLs name a document, a workspace/version/microversion and an element: `/d/{did}/w/{wid}/e/{eid}` ([quick start](https://onshape-public.github.io/docs/api-intro/quickstart)).
 - Synchronous STL export answers **307**; follow the redirect yourself and send the auth header again ([import and export](https://onshape-public.github.io/docs/api-adv/translation)).
 - 3MF has no synchronous endpoint. Start a translation with `POST /partstudios/d/{did}/w/{wid}/e/{eid}/translations` and a body like `{"formatName": "3MF", "storeInDocument": false, "translate": true}`, poll `GET /translations/{id}` until `requestState` is `DONE`, then download `GET /documents/d/{did}/externaldata/{resultExternalDataIds[0]}`. The exact format name comes from `GET /translations/translationformats`.

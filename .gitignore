@@ -189,6 +189,6 @@ cypress/screenshots/
 
 litellm-gateway/config.yaml
 
-# Onshape credentials and API keys (see onshape/README.md)
-*.local.txt
-*.local.json
+# Local-only files: credentials, API keys, machine config (see onshape/README.md)
+*.local.*
+*.local
