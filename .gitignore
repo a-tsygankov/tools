@@ -188,3 +188,7 @@ cypress/screenshots/
 .LSOverride
 
 litellm-gateway/config.yaml
+
+# Local-only files: credentials, API keys, machine config (see onshape/README.md)
+*.local.*
+*.local
