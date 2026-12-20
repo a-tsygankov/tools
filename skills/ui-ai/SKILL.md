@@ -1,6 +1,6 @@
 ---
 name: ui-ai
-description: Design truthful AI interactions, streaming responses, progress and diagnostic interfaces.
+description: Use when designing UI for AI features: streaming responses, queued or running jobs, progress, cancellation, errors and agent status dashboards.
 ---
 # AI interaction design
 Model explicit states: idle, queued, running, streaming, completed, cancelled, retryable failure, permanent failure. Show real progress only when measurable; otherwise use indeterminate feedback. Display source and timestamps where useful. Preserve user input and allow safe cancellation/retry. Do not expose private model traces or credentials; use concise operational summaries.

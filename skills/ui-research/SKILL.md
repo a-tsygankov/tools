@@ -1,6 +1,6 @@
 ---
 name: ui-research
-description: Find and compare reference interfaces before designing a product flow.
+description: Use before proposing UI alternatives or a new product flow: gather and compare reference interfaces, with sources, and without sending private material to external services.
 ---
 # Reference research
 Define the actual user task, constraints and competing interaction patterns. Prefer real product screenshots and official docs, then independent reviews. Record source URLs, dates, observed behavior, applicability and limitations. Compare at least two distinct approaches when alternatives matter.

@@ -1,5 +1,7 @@
 # 🧰 macOS Development Environment Setup
 
+> This repository also holds the **shared agent skills and release rules** used by other projects: see [skills/README.md](skills/README.md). The rest of this page covers `VM-configurator/setup-env.sh`.
+
 This repository provides a **unified macOS bootstrap script** (`setup-env.sh`) for preparing a full software-engineering workstation from a clean virtual machine or new Mac.
 
 It supports **four environment categories** — `BASE`, `JAVA`, `DOTNET`, and `EXTENSIONS` — and installs everything needed for professional .NET, Java, and Chrome/Safari extension development.

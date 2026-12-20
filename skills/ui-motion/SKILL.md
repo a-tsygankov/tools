@@ -1,6 +1,6 @@
 ---
 name: ui-motion
-description: Select and implement accessible, performant motion and interactive graphics in existing web apps.
+description: Use when adding or changing animation, transitions, interaction feedback, canvas or other interactive graphics in a web app. Covers engine choice, reduced motion, cancellation and performance evidence.
 ---
 # UI motion
 Inspect AGENTS.md, package manifests, UI components, existing animation dependencies and tests before changing code. Preserve framework, localization, themes, accessibility, business logic and API contracts.
@@ -23,4 +23,4 @@ No production changes before review; no framework migration by default; reduced 
 
 ## Interaction craftsmanship
 Use https://github.com/emilkowalski/skills and https://github.com/jakubkrehel/make-interfaces-feel-better as optional upstream review references. Inspect current versions before adoption. Distinguish direct control feedback (immediate, interruptible) from narrative transitions (product-specific timing). Preserve transform ownership: animate an inner wrapper or host rather than overwriting layout transforms. Test cancellation on navigation, option change, reduced-motion change and disconnect; never leave a hidden or transformed final state. Avoid delaying semantic state updates. On iOS verify stacking, safe areas and touch behavior.
-Suggested starting budgets (not mandatory): button feedback 80–150ms; ordinary transitions 200–350ms; timeline scrubbing immediate; Tarot reveal 1.2–2.8s per its DESIGN.md. Measure actual responsiveness. Do not speed up ceremonial motion merely to match generic UI guidance.
+Suggested starting budgets (not mandatory): button feedback 80–150ms; ordinary transitions 200–350ms; timeline scrubbing immediate; ceremonial or narrative motion (for example a card reveal) follows the timing in the product's DESIGN.md. Measure actual responsiveness. Do not speed up ceremonial motion merely to match generic UI guidance.
