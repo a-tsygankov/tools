@@ -24,3 +24,32 @@ No licenses are asserted for unreviewed content. No copying of upstream files in
 - https://github.com/motiondivision/motion — React motion
 - https://github.com/juliangarnier/anime — framework-independent motion
 No new dependencies are automatically installed.
+
+## Motion and 3D research — 2026-12-20
+Public descriptions reviewed; no installation, execution, security audit or license approval. Exact revision and full terms must be reviewed before adoption. Social post shortlinks were inaccessible; entries 7, 9, 12 and 20 are inferred matches (20 may be TRELLIS.2 rather than TRELLIS). Reported license metadata is not a clearance.
+
+| Reference | Role / review notes |
+|---|---|
+| https://github.com/heygen-com/hyperframes | HTML-to-video compositor; review license and dependencies |
+| https://github.com/remotion-dev/skills | Agent references; runtime Remotion has separate company licensing |
+| https://github.com/greensock/gsap-skills | Agent references; GSAP runtime has standard no-charge license, not MIT |
+| https://github.com/ahujasid/mcp-for-blender | Optional authoring MCP; package declares GPL-3.0-or-later, mixed license files; restrict code execution |
+| https://github.com/EL4CTEO/blender-skills | DCC workflows; verify version and license |
+| https://github.com/LottieFiles/motion-design-skill | Motion craft reference; separate player and asset rights |
+| https://github.com/NiazMorshed2007/reanimate | Likely match; frame comparison reference; no unauthorized copying |
+| https://github.com/doorlessai/explainer-video | Offline visual ideas; avoid copying channel identity/assets |
+| https://github.com/Jakubantalik/thinking-orbs | Likely match; reported MIT; React integration, reference for non-React |
+| https://github.com/CloudAI-X/threejs-skills | Three.js usage references; verify APIs against pinned version |
+| https://github.com/scottstts/Threejs-Awesome-Graphics-Agent-Skills | Scene craft reference; inspect examples and rights |
+| https://github.com/gokayfem/shader-skills | Likely match; shader reference; review per-example provenance |
+| https://github.com/wheresryan22/anatomy | Reported MIT; interactive diagrams, verify technical accuracy |
+| https://github.com/mrdoob/three.js | MIT; candidate GPU runtime |
+| https://github.com/motiondivision/motion | Standalone JS or framework integration; verify exact package license |
+| https://github.com/juliangarnier/anime | MIT reported; framework-neutral motion |
+| https://github.com/ManimCommunity/manim | MIT; offline mathematical animations |
+| https://github.com/motion-canvas/motion-canvas | MIT reported; offline TS composition |
+| https://github.com/sparkjsdev/spark | Three.js Gaussian splat renderer; specialized scenes, check version/terms |
+| https://github.com/microsoft/TRELLIS | Model/most code MIT reported; dependency/model-specific terms; Linux NVIDIA GPU |
+| https://github.com/microsoft/TRELLIS.2 | Alternative possible post match; upstream requires at least 24 GB GPU memory |
+
+See [visual-3d](visual-3d/SKILL.md) and [visual-media](visual-media/SKILL.md). These are candidate references, not an approved dependency list.
