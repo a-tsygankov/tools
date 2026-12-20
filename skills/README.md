@@ -9,6 +9,7 @@ Start with the target repository's AGENTS.md and DESIGN.md. User requests and ex
 | [ui-testing](ui-testing/SKILL.md) | Reproducible browser and visual tests |
 | [ui-research](ui-research/SKILL.md) | Reference research before proposing alternatives |
 | [ui-ai](ui-ai/SKILL.md) | Streaming AI, progress, errors and agent status |
+| [hardware-safety](hardware-safety/SKILL.md) | Code or commands that can move a real motor, servo or wheel, or act near a pet or child |
 
 Workflow: inspect existing code and screenshots; identify constraints; make a small reversible prototype; polish; audit; test; review; merge/deploy only when authorized and verified. Maintain a handoff and journal with commits, commands, screenshots and remaining issues.
 
