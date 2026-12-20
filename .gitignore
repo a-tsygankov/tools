@@ -188,3 +188,7 @@ cypress/screenshots/
 .LSOverride
 
 litellm-gateway/config.yaml
+
+# Onshape credentials and API keys (see onshape/README.md)
+*.local.txt
+*.local.json
