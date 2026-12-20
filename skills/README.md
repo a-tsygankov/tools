@@ -1,4 +1,4 @@
-# Shared UI skills
+# Shared agent skills
 Start with the target repository's AGENTS.md and DESIGN.md. User requests and existing product constraints override generic aesthetic preferences. Use these skills together, not as competing design systems.
 
 | Skill | When to use |
@@ -19,4 +19,13 @@ Clone this repository, then instruct the agent to read the relevant SKILL.md fil
 See [SOURCES.md](SOURCES.md) for external references and review status. These local skills are independently authored project guidance, not copies of third-party skills. No external MCP or installer is required.
 
 ## Mandatory release policy
-All adopting repositories must follow [release-engineering](release-engineering/SKILL.md) for independent module versioning, PWA startup update checks, safe rollout and deployment evidence. See [PWA reference](pwa-reference/README.md) for an adaptable implementation and [the default update mechanism](pwa-reference/UPDATE.md).
+All adopting repositories must follow [release-engineering](release-engineering/SKILL.md) for independent module versioning, PWA update checks, safe rollout and deployment evidence. See [PWA reference](pwa-reference/README.md) for an adaptable implementation and [the default update mechanism](pwa-reference/UPDATE.md).
+
+## Adopting
+Copy the block in [ADOPTING.md](ADOPTING.md) into the repository's AGENTS.md. It sets precedence (owner's request, then local rules, then these skills), the branch-and-PR workflow and the release rules, and carries a revision marker so stale copies are easy to find.
+
+## Changing these skills
+- Each skill is a folder with a `SKILL.md` whose front matter has `name` (the folder name) and a `description` that says when to use it (for example "Use when …"). Agents pick skills by that line.
+- Keep project-specific details (product names, timings, hardware) in the adopting repository, not here.
+- `node skills/scripts/check-skills.mjs` checks front matter and relative links; CI runs it with the PWA reference tests.
+- Documentation-only changes need no version bump. If the adoption block changes, bump its revision in ADOPTING.md.

@@ -1,6 +1,6 @@
 # Default PWA update mechanism
 
-Use this as the default way an installed PWA picks up a new release. Adapt an existing mechanism rather than replace it. It covers the service worker lifecycle; the `version.json` check in [README.md](README.md) stays as the authoritative version comparison and still applies.
+Use this as the default way an installed PWA picks up a new release. Adapt an existing mechanism rather than replace it. When the worker script (or a script it imports) is byte-different for every release, including rollbacks, this mechanism is the network-only update check that [release-engineering](../release-engineering/SKILL.md) requires. Otherwise add the `version.json` check from [README.md](README.md) as well.
 
 Reference implementation: `site/pwa.js`, `scripts/sw.template.js` and `scripts/test_pwa.mjs` in a-tsygankov/recipes (PR #10).
 

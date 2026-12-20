@@ -1,6 +1,6 @@
 ---
 name: ui-design
-description: Plan or redesign an interface while preserving the product's identity and established workflows.
+description: Use when building a new screen or flow, or redesigning one. Preserves the product's identity and established workflows, and writes the design contract (DESIGN.md) before broad changes.
 ---
 # Design workflow
 Read AGENTS.md, PRODUCT.md and DESIGN.md where present. Inspect running UI and implementation; distinguish confirmed behavior from assumptions. Identify audience, primary task, critical interactions, theme tokens, layout constraints and localization. For redesigns record baseline screenshots and propose materially different options when requested.

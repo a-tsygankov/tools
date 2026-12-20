@@ -1,6 +1,6 @@
 ---
 name: ui-audit
-description: Review UI code and rendered screens for accessibility, responsive behavior, PWA correctness and performance.
+description: Use when reviewing UI code or rendered screens before declaring UI work done: accessibility, responsive layout, iOS PWA behaviour and performance. Reports findings with evidence, never claims compliance from static review.
 ---
 # Audit
 Start from the current UI and project-specific contract. Check keyboard and focus order, semantic buttons and labels, contrast (WCAG AA), reduced motion, screen-reader announcements, error recovery and meaningful loading states. Test touch targets (aim for 44 CSS px where practical), pointer cancellation, long-press, repeat actions and no accidental zoom.
