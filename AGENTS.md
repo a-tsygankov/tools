@@ -3,6 +3,7 @@
 This repository holds independent tools and the shared agent standards that other repositories adopt.
 
 - `skills/`: shared agent skills and release rules. Start at [skills/README.md](skills/README.md); adopting repositories copy the block in [skills/ADOPTING.md](skills/ADOPTING.md).
+- `sim-ui/`: the shared interface of device simulators (TypeScript); see its README. Projects copy its built files, so raise its version with every visible change.
 - `pr-mermaid-diagrams/`: reusable GitHub workflow; see its README and CHANGELOG.
 - `VM-configurator/`, `litellm-gateway/`: local machine setup scripts.
 

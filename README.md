@@ -1,6 +1,6 @@
 # 🧰 macOS Development Environment Setup
 
-> This repository also holds the **shared agent skills and release rules** used by other projects: see [skills/README.md](skills/README.md). The rest of this page covers `VM-configurator/setup-env.sh`.
+> This repository also holds the **shared agent skills and release rules** used by other projects: see [skills/README.md](skills/README.md). **[sim-ui](sim-ui/README.md)** is the shared interface of device simulators. The rest of this page covers `VM-configurator/setup-env.sh`.
 
 This repository provides a **unified macOS bootstrap script** (`setup-env.sh`) for preparing a full software-engineering workstation from a clean virtual machine or new Mac.
 
