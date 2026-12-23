@@ -1,6 +1,6 @@
 ---
 name: release-engineering
-description: Use before changing anything that ships (UI/PWA, API worker, service, firmware, schema, data format) and before any merge or deploy. Covers independent module versions, PWA update checks, safe rollout and deployment evidence.
+description: Use before changing anything that ships (UI/PWA, API worker, service, firmware, schema, data format) or a CI workflow's triggers, and before any merge or deploy. Covers independent module versions, PWA update checks, CI triggers, safe rollout and deployment evidence.
 ---
 # Precedence
 The user's request in the current conversation, then the repository's AGENTS.md and CI gates, then this skill. Where the repository is stricter, it wins; this skill never loosens a local gate. Report a conflict instead of silently picking one.
@@ -46,6 +46,20 @@ Test, and record which were actually run:
 - iOS Safari and installed standalone, separately
 
 Emulation is not a device test. Record physical-device limitations as unverified, not as passed.
+
+## CI triggers
+A GitHub Actions workflow with both `pull_request` and an unfiltered `push` runs twice for every commit pushed to a branch with an open pull request. Let `pull_request` test branches and limit `push` to the default branch, where it tests the merged result. Keep the same `paths` filter, if any, on both:
+
+```yaml
+on:
+  pull_request:
+    paths: ['app/**']
+  push:
+    branches: [main]
+    paths: ['app/**']
+```
+
+Trade-off: a branch without a pull request gets no CI on push. Add `workflow_dispatch` if manual runs are wanted.
 
 # 4. Merge and deploy
 - Use the existing CI and branch protections. Do not merge failures or bypass required checks.
