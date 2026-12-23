@@ -1,6 +1,6 @@
 ---
 name: release-engineering
-description: Use before changing anything that ships (UI/PWA, API worker, service, firmware, schema, data format) or a CI workflow's triggers, and before any merge or deploy. Covers independent module versions, PWA update checks, CI triggers, safe rollout and deployment evidence.
+description: Use before changing anything that ships (UI/PWA, API worker, service, firmware, schema, data format) or a CI workflow's triggers, and before any merge or deploy.
 ---
 # Precedence
 The user's request in the current conversation, then the repository's AGENTS.md and CI gates, then this skill. Where the repository is stricter, it wins; this skill never loosens a local gate. Report a conflict instead of silently picking one.
