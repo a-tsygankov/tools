@@ -15,9 +15,16 @@ Read local AGENTS.md, DESIGN.md, existing renderer and deployment constraints; u
 - Offline video: see [visual-media](../visual-media/SKILL.md). Do not add a video compositor to a live renderer.
 
 ## Character acceptance
-Define silhouette and materials from approved references. Provide actual rendered front/side/rear and three-quarter views, wireframe, scale and motion clips before claiming fidelity. Separate skinning, morphs, eye gaze and jaw from conversation logic. Define rig controls, mood priorities, interruption/blending, neutral recovery, planted feet, anticipation, flight, landing and follow-through; keep preview selectors out of normal child-facing UI. Test each material at identical pose and lighting. Use semantic emotion, not magnitude alone. Lip sync follows available speech timing, not a claim of phoneme accuracy without data.
+- **Evidence:** define silhouette and materials from approved references. Provide actual rendered front/side/rear and three-quarter views, wireframe, scale and motion clips before claiming fidelity.
+- **Separation:** keep skinning, morphs, eye gaze and jaw separate from conversation logic. Keep preview selectors out of the normal end-user UI.
+- **Rig and motion:** define rig controls, mood priorities, interruption/blending, neutral recovery, planted feet, anticipation, flight, landing and follow-through.
+- **Emotion and speech:** use semantic emotion, not magnitude alone. Lip sync follows available speech timing, not a claim of phoneme accuracy without data.
+- **Materials:** test each material at identical pose and lighting. Use depth buffer, correct winding, smooth normals, physically plausible highlights and restrained lighting.
 
-For fur, compare baked texture/normal/roughness, sparse cards/strands, and shell/fin techniques. Author groom in object space; avoid flicker, eyes/mouth intersections and excessive transparent overdraw. Start with a cheap short-pile option; long hair is optional LOD. Use depth buffer, correct winding, smooth normals, physically plausible highlights and restrained lighting. Do not claim actual groom realism from random surface noise.
+### Fur
+- Compare baked texture/normal/roughness, sparse cards/strands, and shell/fin techniques. Start with a cheap short-pile option; long hair is optional LOD.
+- Author groom in object space; avoid flicker, eyes/mouth intersections and excessive transparent overdraw.
+- Do not claim actual groom realism from random surface noise.
 
 ## Performance and compatibility
 - Establish baseline on actual target device/browser. Starting experiment budget: 30 FPS (33.3 ms), optional 60 FPS (16.7 ms); set project-specific geometry, draw call, VRAM, texture and download budgets; report measured p50/p95 frame time and dropped frames, not estimates as benchmarks.

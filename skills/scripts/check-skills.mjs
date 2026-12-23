@@ -18,6 +18,16 @@ for (const entry of readdirSync(root)) {
   const match = readFileSync(file, 'utf8').match(/^---\n([\s\S]*?)\n---\n/);
   if (!match) { fail(file, 'missing front matter'); continue; }
   const field = key => match[1].match(new RegExp(`^${key}:\\s*(.+)$`, 'm'))?.[1].trim();
+  // Agents load front matter with a YAML parser: a plain value containing ": " or " #",
+  // or starting with a YAML indicator, is rejected or cut short unless it is quoted.
+  for (const line of match[1].split('\n')) {
+    const value = line.match(/^[\w-]+:\s+(.*)$/)?.[1].trim();
+    if (value === undefined) { fail(file, `front matter line is not "key: value": ${line}`); continue; }
+    const quoted = /^"(?:[^"\\]|\\.)*"$|^'(?:[^']|'')*'$/.test(value);
+    if (!quoted && /:(\s|$)|\s#|^[\[\]{},&*!|>%@`"'#]|^[-?](\s|$)/.test(value)) {
+      fail(file, `front matter is not valid YAML, quote the value: ${line.slice(0, 60)}`);
+    }
+  }
   if (field('name') !== entry) fail(file, `name should be "${entry}", got "${field('name') ?? ''}"`);
   const description = field('description') ?? '';
   if (description.length < 40) fail(file, 'description should say when to use the skill (40+ characters)');
