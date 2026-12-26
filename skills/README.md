@@ -11,6 +11,7 @@ Start with the target repository's AGENTS.md and DESIGN.md. User requests and ex
 | [visual-3d](visual-3d/SKILL.md) | 3D assets, rigging, real-time rendering, character animation |
 | [visual-media](visual-media/SKILL.md) | Offline video, motion graphics, deterministic composition |
 | [ui-ai](ui-ai/SKILL.md) | Streaming AI, progress, errors and agent status |
+| [hardware-safety](hardware-safety/SKILL.md) | Code or commands that can move a real motor, servo or wheel, or act near a pet or child |
 
 Workflow: inspect existing code and screenshots; identify constraints; make a small reversible prototype; polish; audit; test; review; merge/deploy only when authorized and verified. Maintain a handoff and journal with commits, commands, screenshots and remaining issues.
 

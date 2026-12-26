@@ -12,6 +12,9 @@ Reviewed public repository descriptions and license metadata on 2026-12-19. Thes
 | https://thinkui.xyz | External service; terms/auth not reviewed | optional research |
 | https://uizze.com | External service; terms/auth not reviewed | optional research |
 | https://affectui.com | Check component-specific terms | optional AI UX |
+| https://github.com/arpitg1304/robotics-agent-skills | Apache-2.0; reviewed at 974e0da (physical-safety-protocol, trial-evaluation, task-contracts, robotics-testing) | hardware-safety |
+| https://github.com/google-deepmind/robotics-antigravity-plugin | Apache-2.0; reviewed at d4a1de7 (rules/physical_robot_safety.md only; bundled scripts not reviewed or run) | hardware-safety |
+| https://github.com/AtsushiSakai/PythonRobotics | Not fully reviewed; verify license before copying | optional reference for filtering and path planning |
 
 No licenses are asserted for unreviewed content. No copying of upstream files in this release. Use native agent installation only after explicit review and approval.
 
