@@ -27,7 +27,7 @@ All adopting repositories must follow [release-engineering](release-engineering/
 Copy the block in [ADOPTING.md](ADOPTING.md) into the repository's AGENTS.md. It sets precedence (owner's request, then local rules, then these skills), the branch-and-PR workflow and the release rules, and carries a revision marker so stale copies are easy to find.
 
 ## Changing these skills
-- Each skill is a folder with a `SKILL.md` whose front matter has `name` (the folder name) and a `description` that says when to use it (for example "Use when …"). Agents pick skills by that line.
+- Each skill is a folder with a `SKILL.md` whose front matter has `name` (the folder name) and a `description` that says when to use it (for example "Use when …"). Agents pick skills by that line, so list triggers only and leave the contents to the body. Quote the value if it contains `: `.
 - Keep project-specific details (product names, timings, hardware) in the adopting repository, not here.
-- `node skills/scripts/check-skills.mjs` checks front matter and relative links; CI runs it with the PWA reference tests.
+- `node skills/scripts/check-skills.mjs` checks front matter (including that it is valid YAML) and relative links; CI runs it with the PWA reference tests.
 - Documentation-only changes need no version bump. If the adoption block changes, bump its revision in ADOPTING.md.

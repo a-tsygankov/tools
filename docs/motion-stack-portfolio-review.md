@@ -1,6 +1,6 @@
 # Motion stack portfolio review — 2026-12-20
 
-Historical research for a-tsygankov; product-specific proposals here are advisory, not global rules. Scope: accessible repository inventory (40 repositories returned), README inspection for 18 selected projects; no exhaustive code review or benchmarks. Post by @0xCarnagee, retrieved via public mirror https://www.sotwe.com/0xcarnagee?lang=en . All 20 shortened destinations were inaccessible; names matched against visible prefixes and public repository descriptions. #7, #9, #12 and #20 are provisional matches; all exact post destinations remain unverified. See [source register](../SOURCES.md).
+Historical research for a-tsygankov; product-specific proposals here are advisory, not global rules. Scope: accessible repository inventory (40 repositories returned), README inspection for 18 selected projects; no exhaustive code review or benchmarks. Post by @0xCarnagee, retrieved via public mirror https://www.sotwe.com/0xcarnagee?lang=en . All 20 shortened destinations were inaccessible; names matched against visible prefixes and public repository descriptions. #7, #9, #12 and #20 are provisional matches; all exact post destinations remain unverified. See [source register](../skills/SOURCES.md).
 
 ## Ranked candidates
 | # | Candidate | Recommendation / use |
